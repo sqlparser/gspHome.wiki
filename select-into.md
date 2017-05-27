@@ -9,6 +9,7 @@ select into, can be used to select record into table(maybe temporary table) or v
 * select into variable|variable list|record name
     
     Oracle
-    MySQL: SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;
+
+    MySQL: ```sql SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;```
 
     
