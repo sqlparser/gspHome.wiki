@@ -10,6 +10,6 @@ select into, can be used to select record into table(maybe temporary table) or v
     
     Oracle  
     MySQL: SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;  
-    DB2: sql SELECT INTCOL1 INTO MYINTARRAY1[INTCOL2+MYINTVAR+1] FROM T1
+    DB2: SELECT INTCOL1 INTO MYINTARRAY1[INTCOL2+MYINTVAR+1] FROM T1
 
     
