@@ -13,5 +13,6 @@ select into, can be used to select record into table(maybe temporary table) or v
     Informix  
     MySQL: SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;  
     Oracle  
+    Teradata:  select * into [:]host_variable_name
 
     
