@@ -2,8 +2,8 @@ select into, can be used to select record into table(maybe temporary table) or v
 
 * select into table
 
-    _Greenplum  _
-    _PostgreSQL  _
+    _Greenplum_  
+    _PostgreSQL_  
 
     SQL Server/Sybase/ODBC: Temporary tables come in different flavours including, amongst others, local temporary tables (starting with #), global temporary tables (starting with ##), persistent temporary tables (prefixed by TempDB..), and table variables.(starting with (@)  
 
