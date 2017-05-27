@@ -18,4 +18,5 @@ select into, can be used to select record into table(maybe temporary table) or v
 
 * Database doesn't support select ... into clause
 
-    _Hive_      
+    _Hive_  
+    _Impala_      
