@@ -7,4 +7,8 @@ select into, can be used to select record into table(maybe temporary table) or v
     PostgreSQL
 
 * select into variable|variable list|record name
-Oracle
+    
+    Oracle
+    MySQL: SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;
+
+    
