@@ -1,6 +1,7 @@
 select into, can be used to select record into table(maybe temporary table) or variable.
 
 * select into table
+
     Greenplum  
     PostgreSQL  
 
