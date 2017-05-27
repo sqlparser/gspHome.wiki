@@ -11,7 +11,7 @@ select into, can be used to select record into table(maybe temporary table) or v
 * select into variable|variable list|record name
     
     DB2: 
-      `SELECT INTCOL1 INTO MYINTARRAY1[INTCOL2+MYINTVAR+1] FROM T1`  
+        `SELECT INTCOL1 INTO MYINTARRAY1[INTCOL2+MYINTVAR+1] FROM T1`  
     Informix  
     MySQL: SELECT id, data INTO @x, @y FROM test.t1 LIMIT 1;  
     Oracle  
