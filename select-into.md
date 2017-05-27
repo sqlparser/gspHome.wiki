@@ -1,3 +1,9 @@
-select into
+select into, can be used to select record into table(maybe temporary table) or variable.
+
 * select into table
+SQL Server: Temporary tables come in different flavours including, amongst others, local temporary tables (starting with #), global temporary tables (starting with ##), persistent temporary tables (prefixed by TempDB..), and table variables.(starting with (@)
+
+PostgreSQL
+
 * select into variable|variable list|record name
+Oracle
