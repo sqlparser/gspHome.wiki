@@ -16,4 +16,6 @@ select into, can be used to select record into table(maybe temporary table) or v
     _Oracle_  
     _Teradata_:  `select * into [:]host_variable_name`
 
-    
+* Database doesn't support select ... into clause
+
+    _Hive_      
