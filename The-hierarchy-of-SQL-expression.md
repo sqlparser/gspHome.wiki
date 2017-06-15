@@ -1,11 +1,11 @@
 + scalar expr
    - primary expr
-      + function call
       + value expr
          - literal
+      + function call
    - binary expr
 + query expr(table expr)
-2. query expr(table expr)
+
 
 # Headings (\# \#\# \#\#\# etc.)
 
