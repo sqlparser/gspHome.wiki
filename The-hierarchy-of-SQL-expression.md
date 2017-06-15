@@ -1,4 +1,4 @@
-+ scalar expr, a single value know as a field, or a list of single value know as a row
++ **scalar expr**, a single value know as a field, or a list of single value know as a row
    - primary expr, in a primitive form.
       + value expr, a constant specifies a value.
          - literal
