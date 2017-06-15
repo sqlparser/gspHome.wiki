@@ -1,10 +1,10 @@
-+ scalar expr
++ scalar expr, single value know as field, or a list of single value know as a row
    - primary expr
       + value expr
          - literal
       + function call
    - binary expr
-+ query expr(table expr)
++ query expr(table expr), a set of rows
 
 
 # Headings (\# \#\# \#\#\# etc.)
